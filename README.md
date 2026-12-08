@@ -20,7 +20,7 @@ Please ensure that the dataset and configuration paths are correctly specified b
 
 <h2> 2. Model Prediction </h2>
 <p>
-  <img src="https://img.shields.io/badge/Script-train.py-blue?logo=python&logoColor=white" alt="predict.py">
+  <img src="https://img.shields.io/badge/Script-predict.py-blue?logo=python&logoColor=white" alt="predict.py">
 </p>
 After training, use the prediction script to perform ecotoxicity prediction:
 
