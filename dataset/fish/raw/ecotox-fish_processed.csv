@@ -1,0 +1,641 @@
+common_name,smiles,ecotox_conc1_mean_avg,label
+"1,2-dichloropropane",CC(Cl)CCl,201.2,0.0
+"1,3-dichloropropene",C=CC(Cl)Cl,4.0115625,1.0
+1-decanol,CCCCCCCCCCO,4.35,1.0
+1-naphthylacetic acid,O=C(O)Cc1cccc2ccccc12,48.333333333333336,0.0
+"2,2',4,5,5'-pentachlorobiphenyl",C1=CC(=C(C=C1Cl)C2=CC(=C(C=C2Cl)Cl)Cl)Cl,0.01,1.0
+"2,3,5,6-tetrachloroaniline",C1=C(C(=C(C(=C1Cl)Cl)N)Cl)Cl,0.271,1.0
+"2,3,6-TBA",O=C(O)c1c(Cl)ccc(Cl)c1Cl,8.5,1.0
+"2,4,5-trichlorophenol",Oc1cc(Cl)c(Cl)cc1Cl,0.7314444444444445,1.0
+"2,4-D-butyl ester",CCCCOC(=O)COc1ccc(Cl)cc1Cl,0.94,1.0
+"2,4-D-dimethylammonium",CNC.O=C(O)COc1ccc(Cl)cc1Cl,434.7083333333333,0.0
+"2,4-D-diolamine",O=C(O)COc1ccc(Cl)cc1Cl.OCCNCCO,120.5,0.0
+"2,4-D-doboxyl",CCCCOC(C)COC(=O)COc1ccc(Cl)cc1Cl,0.7451249999999999,1.0
+"2,4-D-heptylammonium",CCCCCCCN.O=C(O)COc1ccc(Cl)cc1Cl,4.7,1.0
+"2,4-D-isoctyl",CC(C)CCCCCOC(=O)COc1ccc(Cl)cc1Cl,48.81111111111111,0.0
+"2,4-D-isopropyl",CC(C)OC(=O)COc1ccc(Cl)cc1Cl,0.5933333333333334,1.0
+"2,4-D-isopropylammonium",CC(C)N.O=C(O)COc1ccc(Cl)cc1Cl,2240.0,0.0
+"2,4-D-potassium",O=C([O-])COc1ccc(Cl)cc1Cl.[K+],194.0,0.0
+"2,4-D-terboxyl",CCCCOCCCOC(=O)COc1ccc(Cl)cc1Cl,5.4,1.0
+"2,4-D-tripromine",CC(O)CN(CC(C)O)CC(C)O.O=C(O)COc1ccc(Cl)cc1Cl,351.5,0.0
+"2,5-dichlorobenzoic acid methyl ester",COC(=O)c1cc(Cl)ccc1Cl,13.9,0.0
+"2,6-dichlorobenzamide",C1=CC(=C(C(=C1)Cl)C(=O)N)Cl,352.0,0.0
+"2,6-difluorobenzoic acid",C1=CC(=C(C(=C1)F)C(=O)O)F,84.5,0.0
+2-(octylthio)ethanol,CCCCCCCCSCCO,2.8499999999999996,1.0
+2-allyphenol,C=CCc1ccccc1O,14.1,0.0
+2-aminobutane,CCC(C)N,227.5,0.0
+2-methoxyethylmercury chloride,[CH2]COC.[Cl-].[Hg+],0.5575,1.0
+2-methylnaphthalene,Cc1ccc2ccccc2c1,1.456,1.0
+2-phenylphenol,Oc1ccccc1-c1ccccc1,4.450909090909092,1.0
+4-Chloro-3-methylphenol,CC1=C(C=CC(=C1)O)Cl,4.97675,1.0
+4-aminopyridine,Nc1ccncc1,4.2,1.0
+4-indol-3-ylbutyric acid,C1=CC=C2C(=C1)C(=CN2)CCCC(=O)O,90.5,0.0
+Acetamiprid,CC(=NC#N)N(C)Cc1ccc(Cl)nc1,87.16666666666667,0.0
+Acetochlor,CCOCN(C(=O)CCl)c1c(C)cccc1CC,0.9799999999999999,1.0
+Acifluorfen,O=C(O)c1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-],83.0,0.0
+Acifluorfen-sodium,O=C([O-])c1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-].[Na+],64.0,0.0
+Acrolein,C=CC=O,0.054844444444444446,1.0
+Aldoxycarb,CNC(=O)ON=CC(C)(C)S(C)(=O)=O,47.5,0.0
+Aldrin,ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,0.014235333333333332,1.0
+Allethrin,C=CCC1=C(C)C(OC(=O)C2C(C=C(C)C)C2(C)C)CC1=O,0.030365625,1.0
+Allyl Isothiocyanate,C=CCN=C=S,0.0813,1.0
+Alpha-endosulfan,O=S1OCC2C(CO1)C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,0.0005,1.0
+Alpha-hexachlorocyclohexane,C1(C(C(C(C(C1Cl)Cl)Cl)Cl)Cl)Cl,8.0,1.0
+Aluminum phosphide,[Al]#P,0.126,1.0
+Amicarbazone,CC(C)c1nn(C(=O)NC(C)(C)C)c(=O)n1N,124.45,0.0
+Aminocyclopyrachlor,Nc1nc(C2CC2)nc(C(=O)O)c1Cl,121.0,0.0
+Aminocyclopyrachlor-methyl,COC(=O)c1nc(C2CC2)nc(N)c1Cl,14.0,0.0
+Aminopyralid,Nc1cc(Cl)nc(C(=O)O)c1Cl,100.0,0.0
+Amitraz,Cc1ccc(N=CN(C)C=Nc2ccc(C)cc2C)c(C)c1,1.552,1.0
+Amitrole,Nc1ncn[nH]1,278.6666666666667,0.0
+Ammonium sulfamate,NS(=O)(=O)[O-].[NH4+],191.5,0.0
+Ancymidol,COc1ccc(C(O)(c2cncnc2)C2CC2)cc1,100.0,0.0
+Anilazine,Clc1nc(Cl)nc(Nc2ccccc2Cl)n1,0.22549999999999998,1.0
+Aramite,CC(COc1ccc(C(C)(C)C)cc1)OS(=O)OCCCl,0.3333333333333333,1.0
+Arsenic acid,O=[As](O)(O)O,57.892857142857146,0.0
+Aspon,CCCOP(=S)(OCCC)OP(=S)(OCCC)OCCC,1.8431666666666668,1.0
+Asulam,COC(=O)NS(=O)(=O)c1ccc(N)cc1,2088.75,0.0
+Asulam sodium,COC(=O)[N-]S(=O)(=O)c1ccc(N)cc1.[Na+],180.0,0.0
+Azinphos-ethyl,CCOP(=S)(OCC)SCn1nnc2ccccc2c1=O,0.01055,1.0
+Azinphos-methyl,COP(=S)(OC)SCn1nnc2ccccc2c1=O,0.82659472,1.0
+Azoxystrobin,COC=C(C(=O)OC)c1ccccc1Oc1cc(Oc2ccccc2C#N)ncn1,0.785,1.0
+Bendiocarb,CNC(=O)Oc1cccc2c1OC(C)(C)O2,1.170125,1.0
+Benfluralin,CCCCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],1.5455,1.0
+Benomyl,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc21,0.6350000000000001,1.0
+Bensulfuron-methyl,COC(=O)c1ccccc1CS(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1,161.0,0.0
+Bensulide,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,1.221125,1.0
+Bentazone,CC(C)N1C(=O)c2ccccc2NS1(=O)=O,1650.6666666666667,0.0
+Bentazone-sodium,CC(C)N1C(=O)c2ccccc2[N-]S1(=O)=O.[Na+],599.1666666666666,0.0
+Benthiazole,N#CSCSc1nc2ccccc2s1,0.022232,1.0
+Benzalkonium Chloride,CCCCCCCCCCCCC[N+](C)(C)CC1=CC=CC=C1.[Cl-],2.4225,1.0
+Benzoylprop-ethyl,CCOC(=O)C(C)N(C(=O)c1ccccc1)c1ccc(Cl)c(Cl)c1,0.8125,1.0
+Benzyl benzoate,O=C(OCc1ccccc1)c1ccccc1,1.4,1.0
+Bethoxazin,O=S1CCON=C1c1cc2ccccc2s1,0.028500000000000004,1.0
+Bifenazate,COc1ccc(-c2ccccc2)cc1NNC(=O)OC(C)C,0.6699999999999999,1.0
+Bifenthrin,Cc1c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)cccc1-c1ccccc1,0.018173500000000002,1.0
+Binapacryl,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1OC(=O)C=C(C)C,0.04259999999999999,1.0
+Bioresmethrin,CC(C)=CC1C(C(=O)OCc2coc(Cc3ccccc3)c2)C1(C)C,0.00071,1.0
+Bis(2-chloroethyl)ether,ClCCOCCCl,600.0,0.0
+Bispyribac-sodium,COc1cc(OC)nc(Oc2cccc(Oc3nc(OC)cc(OC)n3)c2C(=O)[O-])n1.[Na+],102.0,0.0
+Bitertanol,CC(C)(C)C(O)C(Oc1ccc(-c2ccccc2)cc1)n1cncn1,2.1500000000000004,1.0
+Boric acid,OB(O)O,1103.8,0.0
+Boscalid,O=C(Nc1ccccc1-c1ccc(Cl)cc1)c1cccnc1Cl,3.2,1.0
+Brodifacoum,O=c1oc2ccccc2c(O)c1C1CC(c2ccc(-c3ccc(Br)cc3)cc2)Cc2ccccc21,0.29125,1.0
+Bromacil,CCC(C)n1c(=O)[nH]c(C)c(Br)c1=O,135.16666666666666,0.0
+Bromacil-lithium,CCC(C)n1c(=O)[n-]c(C)c(Br)c1=O.[Li+],380.5,0.0
+Bromadiolone,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,2.2,1.0
+Bromethalin,CN(c1c(Br)cc(Br)cc1Br)c1c([N+](=O)[O-])cc([N+](=O)[O-])cc1C(F)(F)F,0.29950000000000004,1.0
+Bromofenoxim,O=C1C(Br)=CC(=CNOc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C=C1Br,0.55,1.0
+Bromophos-ethyl,CCOP(=S)(OCC)Oc1cc(Cl)c(Br)cc1Cl,0.845,1.0
+Bromoxynil-butanoate,CCCC(=O)Oc1c(Br)cc(C#N)cc1Br,0.037,1.0
+Bromoxynil-heptanoate,CCCCCCC(=O)Oc1c(Br)cc(C#N)cc1Br,0.028999999999999998,1.0
+Bromoxynil-octanoate,CCCCCCCC(=O)Oc1c(Br)cc(C#N)cc1Br,0.19275,1.0
+Bromuconazole,Clc1ccc(C2(Cn3cncn3)CC(Br)CO2)c(Cl)c1,3.375,1.0
+Bronopol,O=[N+]([O-])C(Br)(CO)CO,30.845,0.0
+Brucine,COc1cc2c(cc1OC)C13CCN4CC5=CCOC6CC(=O)N2C1C6C5CC43,36.0,0.0
+Butachlor,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC,0.4425,1.0
+Butafenacil,C=CCOC(=O)C(C)(C)OC(=O)c1cc(-n2c(=O)cc(C(F)(F)F)n(C)c2=O)ccc1Cl,6.6000000000000005,1.0
+Butamifos,CCOP(=S)(NC(C)CC)Oc1cc(C)ccc1[N+](=O)[O-],4.1,1.0
+Butanethiol,CCCCS,2350.0,0.0
+Butopyronoxyl,CCCCOC(=O)C1=CC(=O)CC(C)(C)O1,39.5,0.0
+Butralin,CCC(C)Nc1c([N+](=O)[O-])cc(C(C)(C)C)cc1[N+](=O)[O-],0.685,1.0
+Cacodylic acid,C[As](C)(=O)O,180.0,0.0
+Cadusafos,CCOP(=O)(SC(C)CC)SC(C)CC,0.15150000000000002,1.0
+Calcium arsenate,O=[As]([O-])([O-])[O-].O=[As]([O-])([O-])[O-].[Ca+2].[Ca+2].[Ca+2],64.0,0.0
+Calcium chloride,[Ca+2].[Cl-].[Cl-],8891.42857142857,0.0
+Calcium hydroxide,[Ca+2].[OH-].[OH-],308.5,0.0
+Camphechlor,ClCC1(C(Cl)Cl)C2CC(Cl)(Cl)C1(CCl)C(Cl)C2Cl,0.034781772151898746,1.0
+Captafol,O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)C(Cl)Cl,0.0850888888888889,1.0
+Captan,O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)Cl,0.16118095238095237,1.0
+Carbendazim,COC(=O)Nc1nc2ccccc2[nH]1,0.49256,1.0
+Carbofuran,CNC(=O)Oc1cccc2c1OC(C)(C)C2,1.0724934782608693,1.0
+Carbon disulfide,S=C=S,135.0,0.0
+Carbon tetrachloride,ClC(Cl)(Cl)Cl,47.58571428571429,0.0
+Carbophenothion,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,1.175,1.0
+Carbosulfan,CCCCN(CCCC)SN(C)C(=O)Oc1cccc2c1OC(C)(C)C2,0.231,1.0
+Cartap hydrochloride,CN(C)C(CSC(N)=O)CSC(N)=O.Cl,0.3536,1.0
+Chinomethionat,Cc1ccc2nc3sc(=O)sc3nc2c1,0.33708,1.0
+Chloramben,Nc1cc(Cl)cc(C(=O)O)c1Cl,10.0,1.0
+Chloramben-ammonium,Nc1cc(Cl)cc(C(=O)[O-])c1Cl.[NH4+],1000.0,0.0
+Chlordecone,O=C1C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,0.13645833333333332,1.0
+Chlordimeform,Cc1cc(Cl)ccc1N=CN(C)C,15.533333333333331,0.0
+Chloretazate potassium,CCn1c(C)cc(=O)c(C(=O)[O-])c1-c1ccc(Cl)cc1.[K+],1167.5,0.0
+Chlorethoxyfos,CCOP(=S)(OCC)OC(Cl)C(Cl)(Cl)Cl,0.04565,1.0
+Chlorfenac,O=C(O)Cc1c(Cl)ccc(Cl)c1Cl,19.5,0.0
+Chlorfenapyr,CCOCn1c(-c2ccc(Cl)cc2)c(C#N)c(Br)c1C(F)(F)F,0.00952,1.0
+Chlorfenethol,CC(O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1,1.246,1.0
+Chlorfenson,O=S(=O)(Oc1ccc(Cl)cc1)c1ccc(Cl)cc1,1.2226666666666668,1.0
+Chlorfenvinphos,CCOP(=O)(OCC)OC(=CCl)c1ccc(Cl)cc1Cl,0.2665,1.0
+Chlorflurenol-methyl,COC(=O)C1(O)c2ccccc2-c2ccc(Cl)cc21,1.996,1.0
+Chlormequat chloride,C[N+](C)(C)CCCl.[Cl-],550.0,0.0
+Chlorobenzilate,CCOC(=O)C(O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1,1.1900000000000002,1.0
+Chloroneb,COc1cc(Cl)c(OC)cc1Cl,5.5,1.0
+Chlorophacinone,O=C1c2ccccc2C(=O)C1C(=O)C(c1ccccc1)c1ccc(Cl)cc1,0.526,1.0
+Chloropicrin,O=[N+]([O-])C(Cl)(Cl)Cl,0.042805,1.0
+Chlorothalonil,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,0.08561538461538462,1.0
+Chlorotoluron,Cc1ccc(NC(=O)N(C)C)cc1Cl,67.5,0.0
+Chloroxylenol,Cc1cc(O)cc(C)c1Cl,1.355,1.0
+Chloroxynil,N#Cc1cc(Cl)c(O)c(Cl)c1,24.3,0.0
+Chlorpropham,CC(C)OC(=O)Nc1cccc(Cl)c1,5.455,1.0
+Chlorpyrifos,CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,0.28900203703703703,1.0
+Chlorpyrifos-methyl,COP(=S)(OC)Oc1nc(Cl)c(Cl)cc1Cl,0.35380000000000006,1.0
+Chlorsulfuron,COc1nc(C)nc(NC(=O)NS(=O)(=O)c2ccccc2Cl)n1,135.6,0.0
+Chlorthion,COP(=S)(OC)Oc1ccc([N+](=O)[O-])c(Cl)c1,1.9366666666666665,1.0
+Clethodim,CCSC(C)CC1CC(=O)C(=C(CC)NOCC=CCl)C(=O)C1,54.0,0.0
+Clodinafop-propargyl,C#CCOC(=O)C(C)Oc1ccc(Oc2ncc(Cl)cc2F)cc1,0.47000000000000003,1.0
+Clofencet potassium,CCc1c(C(=O)[O-])c(=O)cnn1-c1ccc(Cl)cc1.[K+],4750.0,0.0
+Clofibric acid,CC(C)(Oc1ccc(Cl)cc1)C(=O)O,526.5,0.0
+Clomazone,CC1(C)CON(Cc2ccccc2Cl)C1=O,26.5,0.0
+Clopyralid,O=C(O)c1nc(Cl)ccc1Cl,700.0,0.0
+Clopyralid-olamine,NCCO.O=C(O)c1nc(Cl)ccc1Cl,1956.58,0.0
+Cloransulam-methyl,CCOc1nc(F)cc2nc(S(=O)(=O)Nc3c(Cl)cccc3C(=O)OC)nn12,120.0,0.0
+Copper II acetate,CC(=O)[O-].CC(=O)[O-].[Cu+2],0.24783333333333335,1.0
+Copper II chloride,Cl[Cu]Cl,0.29988991596638653,1.0
+Copper acetoarsenite,CC(=O)[O-].CC(=O)[O-].[Cu+2].[Cu+2].[Cu+2].[Cu+2].[O-][As]1O[As]([O-])O[As]([O-])O1.[O-][As]1O[As]([O-])O[As]([O-])O1,7.5,1.0
+Copper naphthenate,CCC1CCC(CCC(=O)[O-])C1.CCC1CCC(CCC(=O)[O-])CC1.[Cu+2],0.7936666666666666,1.0
+Copper oleate,CCCCCCCC/C=C\CCCCCCCC(=O)[O-].CCCCCCCC/C=C\CCCCCCCC(=O)[O-].[Cu+2],14.0,0.0
+Cuelure,CC(=O)CCc1ccc(OC(C)=O)cc1,16.0,0.0
+Cyanamide,N#CN,87.17925966666667,0.0
+Cybutryne,CSc1nc(NC2CC2)nc(NC(C)(C)C)n1,1.3966666666666665,1.0
+Cyclanilide,O=C(O)C1(C(=O)Nc2ccc(Cl)cc2Cl)CC1,13.5,0.0
+Cycloate,CCSC(=O)N(CC)C1CCCCC1,6.357142857142857,1.0
+Cyhalofop-butyl,CCCCOC(=O)C(C)Oc1ccc(Oc2ccc(C#N)cc2F)cc1,0.7266666666666667,1.0
+Cyhalothrin,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,0.0005,1.0
+Cyhexatin,C1CCC([Sn](C2CCCCC2)C2CCCCC2)CC1.O,0.017695384615384616,1.0
+Cyphenothrin,CC(C)=CC1C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,0.00035499999999999996,1.0
+Cyproconazole,CC(C1CC1)C(O)(Cn1cncn1)c1ccc(Cl)cc1,20.0,0.0
+Cyprodinil,Cc1cc(C2CC2)nc(Nc2ccccc2)n1,2.5966666666666667,1.0
+Cyromazine,Nc1nc(N)nc(NC2CC2)n1,89.73333333333335,0.0
+D-phenothrin,CC(C)=CC1C(C(=O)OCc2cccc(Oc3ccccc3)c2)C1(C)C,0.012975,1.0
+DDD,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,2.5090833333333333,1.0
+Dalapon,CC(Cl)(Cl)C(=O)O,7373.75,0.0
+Dalapon-sodium,CC(Cl)(Cl)C(=O)[O-].[Na+],340.0,0.0
+Daminozide,CN(C)NC(=O)CCC(=O)O,232.4333333333333,0.0
+Dazomet-sodium,CN1[CH-]SC(=S)N(C)C1.[Na+],4.6,1.0
+Debacarb,CCOCCOCCOC(=O)Nc1nc2ccccc2[nH]1,438.2,0.0
+Desmedipham,CCOC(=O)Nc1cccc(OC(=O)Nc2ccccc2)c1,3.85,1.0
+Di-n-propyl isocinchomeronate,CCCOC(=O)c1ccc(C(=O)OCCC)nc1,0.72,1.0
+Diamidaphos,CNP(=O)(NC)Oc1ccccc1,180.0,0.0
+Diammonium phosphate,O=P([O-])([O-])O.[NH4+].[NH4+],84.7,0.0
+Dicamba,COc1c(Cl)ccc(Cl)c1C(=O)O,161.11666666666667,0.0
+Dicamba-diglycolamine,COc1c(Cl)ccc(Cl)c1C(=O)O.NCCOCCO,400.0,0.0
+Dicamba-dimethylammonium,CNC.COc1c(Cl)ccc(Cl)c1C(=O)O,1000.0,0.0
+Dicamba-potassium,COc1c(Cl)ccc(Cl)c1C(=O)[O-].[K+],155.0,0.0
+Dicamba-sodium,COc1c(Cl)ccc(Cl)c1C(=O)[O-].[Na+],632.0,0.0
+Dichlofenthion,CCOP(=S)(OCC)Oc1ccc(Cl)cc1Cl,1.59,1.0
+Dichlone,O=C1C(Cl)=C(Cl)C(=O)c2ccccc21,0.07966666666666668,1.0
+Dichlorprop-P-2-ethylhexyl,CCCCC(CC)COC(=O)C(C)Oc1ccc(Cl)cc1Cl,7.800000000000001,1.0
+Dichlorprop-P-dimethylammonium,CNC.C[C@@H](Oc1ccc(Cl)cc1Cl)C(=O)O,130.0,0.0
+Dichlorprop-butotyl,CCCCOCCOC(=O)C(C)Oc1ccc(Cl)cc1Cl,1.6307500000000001,1.0
+Dichlorprop-isoctyl,CCCCCCC(C)OC(=O)C(C)Oc1ccc(Cl)cc1Cl,42.0,0.0
+Diclosulam,CCOc1nc(F)cc2nc(S(=O)(=O)Nc3c(Cl)cccc3Cl)nn12,123.0,0.0
+Dicofol,OC(c1ccc(Cl)cc1)(c1ccc(Cl)cc1)C(Cl)(Cl)Cl,0.7065882352941176,1.0
+Dicoumarol,O=c1oc2ccccc2c(O)c1Cc1c(O)c2ccccc2oc1=O,5.11,1.0
+Dicyclopentadiene,C1=CC2C3C=CC(C3)C2C1,29.099999999999998,0.0
+Dieldrin,ClC1=C(Cl)C2(Cl)C3C4CC(C5OC45)C3C1(Cl)C2(Cl)Cl,0.2226336538461538,1.0
+Dienochlor,ClC1=C(Cl)C(Cl)(C2(Cl)C(Cl)=C(Cl)C(Cl)=C2Cl)C(Cl)=C1Cl,0.325,1.0
+Diethatyl-ethyl,CCOC(=O)CN(C(=O)CCl)c1c(CC)cccc1CC,3.175,1.0
+Diethyltoluamide,CCN(CC)C(=O)c1cccc(C)c1,85.41666666666667,0.0
+Difenoconazole,CC1COC(Cn2cncn2)(c2ccc(Oc3ccc(Cl)cc3)cc2Cl)O1,1.2175,1.0
+Difenzoquat metilsulfate,COS(=O)(=O)[O-].Cn1c(-c2ccccc2)cc(-c2ccccc2)[n+]1C,314.02,0.0
+Difethialone,O=c1c(C2CC(c3ccc(-c4ccc(Br)cc4)cc3)Cc3ccccc32)c(O)sc2ccccc12,0.063,1.0
+Diflubenzuron,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)cc1,265.8095238095238,0.0
+Dikegulac-sodium,CC1(C)OCC2OC3(C(=O)[O-])OC(C)(C)OC3C2O1.[Na+],7500.0,0.0
+Dimethametryn,CCNc1nc(NC(C)C(C)C)nc(SC)n1,5.0,1.0
+Dimethenamid,COCC(C)N(C(=O)CCl)c1c(C)csc1C,4.5,1.0
+Dimethrin,CC(C)=CC1C(C(=O)OCc2ccc(C)cc2C)C1(C)C,0.09969523809523809,1.0
+Dimethyl disulfide,CSSC,0.96,1.0
+Dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,70.5,0.0
+Dimoxystrobin,CNC(=O)C(=NOC)c1ccccc1COc1cc(C)ccc1C,0.039,1.0
+Dinitramine,CCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)c(N)c1[N+](=O)[O-],1.36425,1.0
+Dinobuton,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1OC(=O)OC(C)C,0.08166666666666667,1.0
+Dinocap,CC=CC(=O)Oc1c(C(C)CCCCCC)cc([N+](=O)[O-])cc1[N+](=O)[O-],0.09292857142857144,1.0
+Dinoseb,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,0.20232222222222224,1.0
+Dinoseb ammonium,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1[O-].[NH4+],0.0675,1.0
+Dinoseb trolamine,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O.OCCN(CCO)CCO,0.0765,1.0
+Dinotefuran,CN=C(NCC1CCOC1)N[N+](=O)[O-],99.3,0.0
+Dioxacarb,CNC(=O)Oc1ccccc1C1OCCO1,26.299999999999997,0.0
+Diphenamid,CN(C)C(=O)C(c1ccccc1)c1ccccc1,61.471428571428575,0.0
+Diphenylamine,c1ccc(Nc2ccccc2)cc1,3.2466666666666666,1.0
+Dipropetryn,CCSc1nc(NC(C)C)nc(NC(C)C)n1,2.7800000000000002,1.0
+Disodium methanearsonate,C[As](=O)([O-])[O-].[Na+].[Na+],406.5,0.0
+Dithianon,N#Cc1sc2c(=O)c3ccccc3c(=O)c=2sc1C#N,0.15250000000000002,1.0
+Dithiopyr,CSC(=O)c1c(C(F)F)nc(C(F)(F)F)c(C(=O)SC)c1CC(C)C,0.5483333333333333,1.0
+Dodecylphenol ethoxylate,CCCCOCCOCCO,1300.0,0.0
+EPN,CCOP(=S)(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1,0.24978000000000003,1.0
+EPTC,CCCN(CCC)C(=O)SCC,33.248571428571424,0.0
+Endothal,O=C(O)C1C2CCC(O2)C1C(=O)O,230.33636363636361,0.0
+Endothal-dipotassium,O=C([O-])[C@@H]1[C@H](C(=O)[O-])[C@H]2CC[C@@H]1O2.[K+].[K+],617.2450000000001,0.0
+Erbon,CC(Cl)(Cl)C(=O)OCCOc1cc(Cl)c(Cl)cc1Cl,4.85,1.0
+Esfenvalerate,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(Cl)cc1,0.002127777777777778,1.0
+Ethalfluralin,C=C(C)CN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0.12941666666666668,1.0
+Ethametsulfuron-methyl,CCOc1nc(NC)nc(NC(=O)NS(=O)(=O)c2ccccc2C(=O)OC)n1,375.0,0.0
+Ethephon,O=P(O)(O)CCCl,216.6,0.0
+Ethion,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,1.2514736842105263,1.0
+Ethoxyquin,CCOc1ccc2c(c1)C(C)=CC(C)(C)N2,18.0,0.0
+Ethyl-DDD,CCc1ccc(C(c2ccc(CC)cc2)C(Cl)Cl)cc1,0.0122,1.0
+Ethylene dichloride,ClCCCl,218.06574999999998,0.0
+Etofenprox,CCOc1ccc(C(C)(C)COCc2cccc(Oc3ccccc3)c2)cc1,0.014032,1.0
+Etoxazole,CCOc1cc(C(C)(C)C)ccc1C1COC(c2c(F)cccc2F)=N1,0.3,1.0
+Etridiazole,CCOc1nc(C(Cl)(Cl)Cl)ns1,1.59,1.0
+Famoxadone,CC1(c2ccc(Oc3ccccc3)cc2)OC(=O)N(Nc2ccccc2)C1=O,0.0125,1.0
+Fenamidone,CSC1=NC(C)(c2ccccc2)C(=O)N1Nc1ccccc1,1.37,1.0
+Fenaminosulf,CN(C)c1ccc(N=NS(=O)(=O)[O-])cc1.[Na+],90.83333333333333,0.0
+Fenarimol,OC(c1ccc(Cl)cc1)(c1cncnc1)c1ccccc1Cl,3.271428571428572,1.0
+Fenazaflor,O=C(Oc1ccccc1)n1c(C(F)(F)F)nc2cc(Cl)c(Cl)cc21,0.32666666666666666,1.0
+Fenbuconazole,N#CC(CCc1ccc(Cl)cc1)(Cn1cncn1)c1ccccc1,1.09,1.0
+Fenbutatin oxide,CC(C)(C[Sn](CC(C)(C)c1ccccc1)(CC(C)(C)c1ccccc1)O[Sn](CC(C)(C)c1ccccc1)(CC(C)(C)c1ccccc1)CC(C)(C)c1ccccc1)c1ccccc1,0.027704,1.0
+Fenchlorphos,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,0.8751111111111113,1.0
+Fenhexamid,CC1(C(=O)Nc2ccc(O)c(Cl)c2Cl)CCCCC1,1.9920000000000002,1.0
+Fenoprop-butometyl,CCCCOCC(C)OC(=O)C(C)Oc1cc(Cl)c(Cl)cc1Cl,4.033333333333333,1.0
+Fenoprop-isoctyl,CC(C)CCCCCOC(=O)C(C)Oc1cc(Cl)c(Cl)cc1Cl,24.2,0.0
+Fenoxaprop-P,CC(Oc1ccc(Oc2nc3ccc(Cl)cc3o2)cc1)C(=O)O,0.3075,1.0
+Fenoxaprop-P-ethyl,CCOC(=O)C(C)Oc1ccc(Oc2nc3ccc(Cl)cc3o2)cc1,0.52,1.0
+Fenpropathrin,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,0.006883750000000001,1.0
+Fenpropimorph,CC(Cc1ccc(C(C)(C)C)cc1)CN1CC(C)OC(C)C1,2.785,1.0
+Fenpyroximate,Cc1nn(C)c(Oc2ccccc2)c1C=NOCc1ccc(C(=O)OC(C)(C)C)cc1,0.0014975000000000001,1.0
+Fenridazon-potassium,Cc1cc(=O)c(C(=O)[O-])nn1-c1ccc(Cl)cc1.[K+],469.26666666666665,0.0
+Fenson,O=S(=O)(Oc1ccc(Cl)cc1)c1ccccc1,5.85,1.0
+Fentin acetate,CC(=O)O[Sn](c1ccccc1)(c1ccccc1)c1ccccc1,0.028000000000000004,1.0
+Fentin chloride,Cl[Sn](c1ccccc1)(c1ccccc1)c1ccccc1,0.019,1.0
+Fentin hydroxide,O.c1ccc([Sn](c2ccccc2)c2ccccc2)cc1,0.023175,1.0
+Ferbam,CN(C)C(=S)[S-].CN(C)C(=S)[S-].CN(C)C(=S)[S-].[Fe+3],2.775,1.0
+Fipronil,N#Cc1nn(-c2c(Cl)cc(C(F)(F)F)cc2Cl)c(N)c1S(=O)C(F)(F)F,0.3108857142857144,1.0
+Flazasulfuron,COc1cc(OC)nc(NC(=O)NS(=O)(=O)c2ncccc2C(F)(F)F)n1,106.5,0.0
+Flonicamid,N#CCNC(=O)c1cnccc1C(F)(F)F,79.89999999999999,0.0
+Fluazinam,O=[N+]([O-])c1cc(C(F)(F)F)c(Cl)c([N+](=O)[O-])c1Nc1ncc(C(F)(F)F)cc1Cl,0.085925,1.0
+Flucarbazone-sodium,COc1nn(C([O-])=NS(=O)(=O)c2ccccc2OC(F)(F)F)c(=O)n1C.[Na+],98.0,0.0
+Fluchloralin,CCCN(CCCl)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0.07275833333333333,1.0
+Flucythrinate,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(OC(F)F)cc1,0.0005728571428571429,1.0
+Fludioxonil,N#Cc1c[nH]cc1-c1cccc2c1OC(F)(F)O2,0.6466666666666666,1.0
+Fluenetil,O=C(Cc1ccc(-c2ccccc2)cc1)OCCF,0.884,1.0
+Flufenacet,CC(C)N(C(=O)COc1nnc(C(F)(F)F)s1)c1ccc(F)cc1,3.4975,1.0
+Flufenpyr-ethyl,CCOC(=O)COc1cc(-n2ncc(C(F)(F)F)c(C)c2=O)c(F)cc1Cl,3.1,1.0
+Flumetralin,CCN(Cc1c(F)cccc1Cl)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],0.018,1.0
+Flumetsulam,Cc1ccn2nc(S(=O)(=O)Nc3c(F)cccc3F)nc2n1,296.5,0.0
+Fluopicolide,O=C(NCc1ncc(C(F)(F)F)cc1Cl)c1c(Cl)cccc1Cl,0.75975,1.0
+Fluorodifen,O=[N+]([O-])c1ccc(Oc2ccc(C(F)(F)F)cc2[N+](=O)[O-])cc1,0.412,1.0
+Fluoxastrobin,CON=C(C1=NOCCO1)c1ccccc1Oc1ncnc(Oc2ccccc2Cl)c1F,0.6296666666666667,1.0
+Fluroxypyr,Nc1c(Cl)c(F)nc(OCC(=O)O)c1Cl,57.15,0.0
+Flurprimidol,CC(C)C(O)(c1ccc(OC(F)(F)F)cc1)c1cncnc1,16.71,0.0
+Fluthiacet-methyl,COC(=O)CSc1cc(N=c2sc(=O)n3n2CCCC3)c(F)cc1Cl,0.0915,1.0
+Flutolanil,CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1,5.766666666666667,1.0
+Fluvalinate,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,0.0049833333333333335,1.0
+Fluxapyroxad,Cn1cc(C(=O)Nc2ccccc2-c2cc(F)c(F)c(F)c2)c(C(F)F)n1,2.4,1.0
+Folpet,O=C1c2ccccc2C(=O)N1SC(Cl)(Cl)Cl,0.2718222222222222,1.0
+Fomesafen-sodium,CS(=O)(=O)N=C([O-])c1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-].[Na+],3355.0,0.0
+Fonofos,CCOP(=S)(CC)Sc1ccccc1,0.41555714285714274,1.0
+Foramsulfuron,COc1cc(OC)nc(NC(=O)NS(=O)(=O)c2cc(NC=O)ccc2C(=O)N(C)C)n1,101.80000000000001,0.0
+Forchlorfenuron,O=C(Nc1ccccc1)Nc1ccnc(Cl)c1,9.0,1.0
+Formetanate hydrochloride,CNC(=O)Oc1cccc(N=CN(C)C)c1.Cl,3.58,1.0
+Fosamine ammonium,CCOP(=O)([O-])C(N)=O.[NH4+],7101.790697674419,0.0
+Fosetyl-aluminum,CCOP(=O)=O.CCOP(=O)=O.CCOP(=O)=O.[Al+3],215.1,0.0
+Fospirate,COP(=O)(OC)Oc1nc(Cl)c(Cl)cc1Cl,0.0019333333333333331,1.0
+Fosthiazate,CCOP(=O)(SC(C)CC)N1CCSC1=O,134.0,0.0
+Halofenozide,CC(C)(C)N(NC(=O)c1ccc(Cl)cc1)C(=O)c1ccccc1,8.5,1.0
+Halosulfuron-methyl,COC(=O)c1c(Cl)nn(C)c1S(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1,74.175,0.0
+Haloxyfop,CC(Oc1ccc(Oc2ncc(C(F)(F)F)cc2Cl)cc1)C(=O)O,782.6666666666666,0.0
+Heptachlor,ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,0.06203461538461538,1.0
+Hexachlorobenzene,Clc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,3.7125,1.0
+Hexachlorocyclohexane,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,1.063,1.0
+Hexachlorocyclopentadiene,C1(=C(C(C(=C1Cl)Cl)(Cl)Cl)Cl)Cl,0.08865,1.0
+Hexachlorophene,Oc1c(Cl)cc(Cl)c(Cl)c1Cc1c(O)c(Cl)cc(Cl)c1Cl,0.162,1.0
+Hexaflumuron,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(OC(F)(F)C(F)F)c(Cl)c1,0.39554999999999996,1.0
+Hydramethylnon,CC1(C)CN=C(NN=C(C=Cc2ccc(C(F)(F)F)cc2)C=Cc2ccc(C(F)(F)F)cc2)NC1,0.30512500000000004,1.0
+Hydrogen peroxide,OO,121.5,0.0
+Hydroprene,CCOC(=O)C=C(C)C=CCC(C)CCCC(C)C,100.0,0.0
+Hymexazol,Cc1cc(=O)[nH]o1,100.0,0.0
+Imazalil,C=CCOC(Cn1ccnc1)c1ccc(Cl)cc1Cl,2.49,1.0
+Imazamox,COCc1cnc(C2=NC(C)(C(C)C)C(=O)N2)c(C(=O)O)c1,120.5,0.0
+Imazapic-ammonium,Cc1cnc(C2=NC(C)(C(C)C)C(=O)N2)c(C(=O)O)c1.N,100.0,0.0
+Imazapyr,CC(C)C1(C)N=C(c2ncccc2C(=O)O)NC1=O,105.0,0.0
+Imazaquin,CC(C)C1(C)N=C(c2nc3ccccc3cc2C(=O)O)NC1=O,340.0,0.0
+Imazethapyr,CCc1cnc(C2=NC(C)(C(C)C)C(=O)N2)c(C(=O)O)c1,245.8,0.0
+Imazosulfuron,COc1cc(OC)nc(NC(=O)NS(=O)(=O)c2c(Cl)nc3ccccn23)n1,86.0,0.0
+Imiprothrin,C#CCN1CC(=O)N(COC(=O)C2C(C=C(C)C)C2(C)C)C1=O,0.054000000000000006,1.0
+Indaziflam,Cc1ccc2c(c1)C(Nc1nc(N)nc(C(C)F)n1)C(C)C2,0.554,1.0
+Indoxacarb,COC(=O)N(C(=O)N1COC2(C(=O)OC)Cc3cc(Cl)ccc3C2=N1)c1ccc(OC(F)(F)F)cc1,0.7184000000000001,1.0
+Iodofenphos,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,0.33104999999999996,1.0
+Iodomethane,CI,1.26,1.0
+Iodosulfuron-methyl-sodium,COC(=O)c1ccc(I)cc1S(=O)(=O)[N-]C(=O)Nc1nc(C)nc(OC)n1.[Na+],90.05,0.0
+Ioxynil,N#Cc1cc(I)c(O)c(I)c1,6.8,1.0
+Ipconazole,CC(C)C1CCC(Cc2ccc(Cl)cc2)C1(O)Cn1cncn1,1.665,1.0
+Iprodione,CC(C)NC(=O)N1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,4.693333333333333,1.0
+Isobornyl thiocyanoacetate,CC1(C)C2CCC1(C)C(OC(=O)CSC#N)C2,0.20750000000000002,1.0
+Isolan,Cc1cc(OC(=O)N(C)C)n(C(C)C)n1,55.35,0.0
+Isoprothiolane,CC(C)OC(=O)C(C(=O)OC(C)C)=C1SCCS1,8.1,1.0
+Isoxaben,CCC(C)(CC)c1cc(NC(=O)c2c(OC)cccc2OC)on1,1.05,1.0
+Isoxathion,CCOP(=S)(OCC)Oc1cc(-c2ccccc2)on1,1.3,1.0
+Kinoprene,C#CCOC(=O)C=C(C)C=CCC(C)CCCC(C)C,196.0,0.0
+Kresoxim-methyl,CON=C(C(=O)OC)c1ccccc1COc1ccccc1C,0.34450000000000003,1.0
+Lactofen,CCOC(=O)C(C)OC(=O)c1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-],2.9000000000000004,1.0
+M-cumenyl methylcarbamate,CNC(=O)Oc1cccc(C(C)C)c1,0.125,1.0
+MCPA-etexyl,CCCCC(CC)COC(=O)COc1cc(Cl)ccc1C,2.175,1.0
+MCPA-isoctyl,Cc1cc(Cl)ccc1OCC(=O)OCCCCCC(C)C,5.8,1.0
+MCPA-sodium,Cc1cc(Cl)ccc1OCC(=O)[O-].[Na+],190.8,0.0
+Maleic hydrazide potassium,O=c1ccc(=O)[nH][nH]1.[K+],550.0,0.0
+Mancozeb,S=C([S-])NCCNC(=S)[S-].S=C([S-])NCCNC(=S)[S-].[Mn+2].[Zn+2],2.8340000000000005,1.0
+Mandipropamid,C#CCOc1ccc(CCNC(=O)C(OCC#C)c2ccc(Cl)cc2)cc1OC,5.1,1.0
+Mecoprop-P-dimethylammonium,CNC.Cc1cc(Cl)ccc1OC(C)C(=O)O,111.5,0.0
+Mecoprop-diolamine,Cc1cc(Cl)ccc1OC(C)C(=O)O.OCCNCCO,180.0,0.0
+Mefluidide,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,978.0,0.0
+Mepiquat chloride,C[N+]1(C)CCCCC1.[Cl-],1841.25,0.0
+Mepronil,Cc1ccccc1C(=O)Nc1cccc(OC(C)C)c1,10.0,1.0
+Mercuric chloride,Cl[Hg]Cl,0.30646562499999996,1.0
+Mesosulfuron-methyl,COC(=O)c1ccc(CNS(C)(=O)=O)cc1S(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1,93.95,0.0
+Mesotrione,CS(=O)(=O)c1ccc(C(=O)C2C(=O)CCCC2=O)c([N+](=O)[O-])c1,122.0,0.0
+Metaflumizone,N#Cc1ccc(CC(=NNC(=O)Nc2ccc(OC(F)(F)F)cc2)c2cccc(C(F)(F)F)c2)cc1,0.732,1.0
+Metalaxyl,COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,99.39999999999999,0.0
+Metam-potassium,CNC(=S)[S-].[K+],85.1,0.0
+Metconazole,CC1(C)CCC(Cc2ccc(Cl)cc2)C1(O)Cn1cncn1,3.3,1.0
+Methazole,Cn1c(=O)on(-c2ccc(Cl)c(Cl)c2)c1=O,3.1192,1.0
+Methiocarb,CNC(=O)Oc1cc(C)c(SC)c(C)c1,1.5951666666666666,1.0
+Methoxychlor,COc1ccc(C(c2ccc(OC)cc2)C(Cl)(Cl)Cl)cc1,0.028899215686274512,1.0
+Methoxyfenozide,COc1cccc(C(=O)NN(C(=O)c2cc(C)cc(C)c2)C(C)(C)C)c1C,4.25,1.0
+Methyl isothiocyanate,CN=C=S,0.09573333333333334,1.0
+Methyl nonyl ketone,CCCCCCCCCC(C)=O,2.1999999999999997,1.0
+Methylene bisthiocyanate,N#CSCSC#N,0.769875,1.0
+Methylmercuric dicyanamide,C[Hg]N=C(N)NC#N,0.166,1.0
+Metobromuron,CON(C)C(=O)Nc1ccc(Br)cc1,58.55,0.0
+Metoxuron,COc1ccc(NC(=O)N(C)C)cc1Cl,10000.0,0.0
+Monolinuron,CON(C)C(=O)Nc1ccc(Cl)cc1,32.74666666666667,0.0
+Monosodium methylarsonate,C[As](=O)([O-])O.[Na+],815.6793103448276,0.0
+Monuron-TCA,CN(C)C(=O)Nc1ccc(Cl)cc1.O=C(O)C(Cl)(Cl)Cl,3.7471428571428578,1.0
+Myclobutanil,CCCCC(C#N)(Cn1cncn1)c1ccc(Cl)cc1,3.3,1.0
+N-methylneodecanamide,CCC(C)(CCC(C)C)C(=O)NC,81.0,0.0
+N-nitrosodimethylamine,CN(C)N=O,940.0,0.0
+Nabam,S=C([S-])NCCNC(=S)[S-].[Na+].[Na+],16.85,0.0
+Naled,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,0.7676499999999999,1.0
+Naptalam,O=C(O)c1ccccc1C(=O)Nc1cccc2ccccc12,215.25,0.0
+Nicosulfuron,COc1cc(OC)nc(NC(=O)NS(=O)(=O)c2ncccc2C(=O)N(C)C)n1,1000.0,0.0
+Nithiazine,O=[N+]([O-])C=C1NCCCS1,129.5,0.0
+Nitralin,CCCN(CCC)c1c([N+](=O)[O-])cc(S(C)(=O)=O)cc1[N+](=O)[O-],30.0,0.0
+Noviflumuron,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(OC(F)(F)C(F)C(F)(F)F)c(Cl)c1F,1.7,1.0
+Octhilinone,CCCCCCCCn1sccc1=O,0.1371666666666667,1.0
+Omethoate,CNC(=O)CSP(=O)(OC)OC,139.0,0.0
+Orthosulfamuron,COc1cc(OC)nc(NC(=O)NS(=O)(=O)Nc2ccccc2C(=O)N(C)C)n1,132.0,0.0
+Oryzalin,CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-],3.1966666666666668,1.0
+Oxadixyl,COCC(=O)N(c1c(C)cccc1C)N1CCOC1=O,320.0,0.0
+Oxine-copper,[Cu+2].[O-]c1cccc2cccnc12.[O-]c1cccc2cccnc12,0.08701,1.0
+Oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,24.0,0.0
+Oxyfluorfen,CCOc1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-],0.294,1.0
+Paclobutrazol,CC(C)(C)C(O)C(Cc1ccc(Cl)cc1)n1cncn1,25.700000000000003,0.0
+Parathion,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1,1.4174291666666665,1.0
+Pebulate,CCCCN(CC)C(=O)SCCC,8.433333333333332,1.0
+Pencycuron,O=C(Nc1ccccc1)N(Cc1ccc(Cl)cc1)C1CCCC1,0.5,1.0
+Penoxsulam,COc1cnc(OC)n2nc(NS(=O)(=O)c3c(OCC(F)F)cccc3C(F)(F)F)nc12,113.25,0.0
+Pentachlorophenol,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,0.22029784053448273,1.0
+Penthiopyrad,CC(C)CC(C)c1sccc1NC(=O)c1cn(C)nc1C(F)(F)F,0.6220000000000001,1.0
+Phenmedipham,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,2.695,1.0
+Phenthoate,CCOC(=O)C(SP(=S)(OC)OC)c1ccccc1,0.02941428571428571,1.0
+Phenylmercuric acetate,CC(=O)O[Hg]c1ccccc1,0.20853333333333335,1.0
+Phorate,CCOP(=S)(OCC)SCSCC,0.04262380952380952,1.0
+Phosacetim,CC(N)=NP(=S)(Oc1ccc(Cl)cc1)Oc1ccc(Cl)cc1,0.445,1.0
+Phosalone,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc21,0.18097222222222223,1.0
+Phoxim,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,0.7653947368421053,1.0
+Phthalide,O=C1OCc2c(Cl)c(Cl)c(Cl)c(Cl)c21,51.0,0.0
+Picloram-isoctyl,CC(C)CCCCCOC(=O)c1nc(Cl)c(Cl)c(N)c1Cl,16.5,0.0
+Picloram-potassium,Nc1c(Cl)c(Cl)nc(C(=O)[O-])c1Cl.[K+],49.25,0.0
+Picloram-triethylammonium,CCN(CC)CC.Nc1c(Cl)c(Cl)nc(C(=O)O)c1Cl,58.92,0.0
+Picloram-tripromine,CC(O)CN(CC(C)O)CC(C)O.Nc1c(Cl)c(Cl)nc(C(=O)O)c1Cl,124.11818181818181,0.0
+Pindone,CC(C)(C)C(=O)C1C(=O)c2ccccc2C1=O,0.905,1.0
+Piperalin,CC1CCCCN1CCCOC(=O)c1ccc(Cl)c(Cl)c1,1.385,1.0
+Piperophos,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,5.5,1.0
+Pirimicarb,Cc1nc(N(C)C)nc(OC(=O)N(C)C)c1C,85.0,0.0
+Pirimiphos-methyl,CCN(CC)c1nc(C)cc(OP(=S)(OC)OC)n1,1.6656666666666666,1.0
+Potassium dimethyldithiocarbamate,CN(C)C(=S)[S-].[K+],0.21,1.0
+Potassium iodide,[I-].[K+],896.0,0.0
+Potassium thiocyanate,N#C[S-].[K+],211.1107142857143,0.0
+Prallethrin,C#CCC1=C(C)C(OC(=O)C2C(C=C(C)C)C2(C)C)CC1=O,0.017,1.0
+Primisulfuron-methyl,COC(=O)c1ccccc1S(=O)(=O)NC(=O)Nc1nc(OC(F)F)cc(OC(F)F)n1,104.6,0.0
+Profenofos,CCCSP(=O)(OCC)Oc1ccc(Br)cc1Cl,0.26536499999999996,1.0
+Prohexadione-calcium,CCC([O-])=C1C(=O)CC(C(=O)[O-])CC1=O.[Ca+2],95.1,0.0
+Prometon,COc1nc(NC(C)C)nc(NC(C)C)n1,26.37142857142857,0.0
+Prometryn,CSc1nc(NC(C)C)nc(NC(C)C)n1,6.0249999999999995,1.0
+Propamocarb,CCCOC(=O)NCCCN(C)C,92.0,0.0
+Propamocarb hydrochloride,CCCOC(=O)NCCCN(C)C.Cl,239.575,0.0
+Propargite,C#CCOS(=O)OC1CCCCC1Oc1ccc(C(C)(C)C)cc1,0.769,1.0
+Propazine,CC(C)Nc1nc(Cl)nc(NC(C)C)n1,4.5,1.0
+Propetamphos,CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C,1.0230000000000001,1.0
+Propham,CC(C)OC(=O)Nc1ccccc1,33.5,0.0
+Propionic acid,CCC(=O)O,99.68,0.0
+Propoxycarbazone-sodium,CCCOc1nn(C([O-])=NS(=O)(=O)c2ccccc2C(=O)OC)c(=O)n1C.[Na+],85.7,0.0
+Propylene oxide,CC1CO1,178.0,0.0
+Propyzamide,C#CC(C)(C)NC(=O)c1cc(Cl)cc(Cl)c1,175.22857142857143,0.0
+Prosulfuron,COc1nc(C)nc(NC(=O)NS(=O)(=O)c2ccccc2CCC(F)(F)F)n1,157.5,0.0
+Prothioconazole,OC(Cc1ccccc1Cl)(Cn1[nH]cnc1=S)C1(Cl)CC1,3.9400000000000004,1.0
+Pymetrozine,CC1=NNC(=O)N(N=Cc2cccnc2)C1,131.0,0.0
+Pyraclostrobin,COC(=O)N(OC)c1ccccc1COc1ccn(-c2ccc(Cl)cc2)n1,0.019866666666666668,1.0
+Pyrasulfotole,Cc1[nH]n(C)c(=O)c1C(=O)c1ccc(C(F)(F)F)cc1S(C)(=O)=O,96.25,0.0
+Pyridaben,CC(C)(C)c1ccc(CSc2cnn(C(C)(C)C)c(=O)c2Cl)cc1,0.012741111111111111,1.0
+Pyridafenthion,CCOP(=S)(OCC)Oc1ccc(=O)n(-c2ccccc2)n1,8.75,1.0
+Pyridate,CCCCCCCCSC(=O)Oc1cc(Cl)nnc1-c1ccccc1,1.65,1.0
+Pyrimethanil,Cc1cc(C)nc(Nc2ccccc2)n1,24.30666666666667,0.0
+Pyriproxyfen,CC(COc1ccc(Oc2ccccc2)cc1)Oc1ccccn1,1.73625,1.0
+Pyrithiobac-sodium,COc1cc(OC)nc(Sc2cccc(Cl)c2C(=O)[O-])n1.[Na+],966.6666666666666,0.0
+Pyroxsulam,COc1cc(OC)n2nc(NS(=O)(=O)c3c(C(F)(F)F)ccnc3OC)nc2n1,97.2,0.0
+Quinclorac,O=C(O)c1c(Cl)ccc2cc(Cl)cnc12,57.55,0.0
+Quinoxyfen,Fc1ccc(Oc2ccnc3cc(Cl)cc(Cl)c23)cc1,0.32,1.0
+Quintozene,O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,0.5511111111111111,1.0
+Rimsulfuron,CCS(=O)(=O)c1cccnc1S(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1,390.0,0.0
+Saflufenacil,CC(C)N(C)S(=O)(=O)NC(=O)c1cc(-n2c(=O)cc(C(F)(F)F)n(C)c2=O)c(F)cc1Cl,110.0,0.0
+Schradan,CN(C)P(=O)(OP(=O)(N(C)C)N(C)C)N(C)C,1549.0,0.0
+Secbumeton,CCNc1nc(NC(C)CC)nc(OC)n1,30.5,0.0
+Sedaxane,Cn1cc(C(=O)Nc2ccccc2C2CC2C2CC2)c(C(F)F)n1,0.8433333333333334,1.0
+Sodium carbonate,O=C([O-])[O-].[Na+].[Na+],453.3333333333333,0.0
+Sodium chlorate,[Na+].[O-][Cl+2]([O-])[O-],7597.5,0.0
+Sodium chloride,[Cl-].[Na+],8419.290322580646,0.0
+Sodium cyanide,[C-]#N.[Na+],0.2483946666666667,1.0
+Sodium ferric EDTA,O=C([O-])CN(CCN(CC(=O)[O-])CC(=O)[O-])CC(=O)[O-].[Fe+3].[Na+],100.0,0.0
+Sodium hexafluorosilicate,F[Si-2](F)(F)(F)(F)F.[Na+].[Na+],57.0,0.0
+Sodium hydrogen carbonate,O=C([O-])O.[Na+],8400.0,0.0
+Sodium hypochlorite,[Na+].[O-]Cl,1.4860358974358974,1.0
+Sodium metabisulfite,O=S([O-])S(=O)(=O)[O-].[Na+].[Na+],32.0,0.0
+Sodium monofluoroacetate,O=C([O-])CF.[Na+],512.0,0.0
+Sodium ortho-phenylphenoxide,[Na+].[O-]c1ccccc1-c1ccccc1,4.05,1.0
+Sodium tetrathiocarbonate,S=C([S-])S[S-].[Na+].[Na+],21.0,0.0
+Spiroxamine,CCCN(CC)CC1COC2(CCC(C(C)(C)C)CC2)O1,17.0,0.0
+Strobane,C=C1C(C)(C)[C@]2(Cl)C(Cl)[C@]1(Cl)C(Cl)(Cl)C2(Cl)Cl,0.0084,1.0
+Sulcofuron-sodium,O=C(Nc1ccc(Cl)c(Cl)c1)Nc1cc(Cl)ccc1Oc1ccc(Cl)cc1S(=O)(=O)[O-].[Na+],5.8999999999999995,1.0
+Sulfallate,C=C(Cl)CSC(=S)N(CC)CC,2.9000000000000004,1.0
+Sulfentrazone,Cc1nn(-c2cc(NS(C)(=O)=O)c(Cl)cc2Cl)c(=O)n1C(F)F,106.9,0.0
+Sulfometuron-methyl,COC(=O)c1ccccc1S(=O)(=O)NC(=O)Nc1nc(C)cc(C)n1,103.5,0.0
+Sulfosulfuron,CCS(=O)(=O)c1nc2ccccn2c1S(=O)(=O)NC(=O)Nc1nc(OC)cc(OC)n1,95.5,0.0
+Sulfotep,CCOP(=S)(OCC)OP(=S)(OCC)OCC,0.30828,1.0
+Sulfur,S,140.0,0.0
+Tartar emetic,O=C([O-])[C@H]([O-])[C@@H]([O-])C(=O)[O-].O=C([O-])[C@H]([O-])[C@@H]([O-])C(=O)[O-].[K+].[K+].[Sb+3].[Sb+3],105.0,0.0
+Tebuconazole,CC(C)(C)C(O)(CCc1ccc(Cl)cc1)Cn1cncn1,4.156666666666667,1.0
+Tebufenozide,CCc1ccc(C(=O)NN(C(=O)c2cc(C)cc(C)c2)C(C)(C)C)cc1,4.1899999999999995,1.0
+Tebufenpyrad,CCc1nn(C)c(C(=O)NCc2ccc(C(C)(C)C)cc2)c1Cl,0.055400000000000005,1.0
+Tebupirimfos,CCOP(=S)(Oc1cnc(C(C)(C)C)nc1)OC(C)C,1.039,1.0
+Tebuthiuron,CNC(=O)N(C)c1nnc(C(C)(C)C)s1,147.25,0.0
+Tecnazene,O=[N+]([O-])c1c(Cl)c(Cl)cc(Cl)c1Cl,0.502,1.0
+Tembotrione,CS(=O)(=O)c1ccc(C(=O)C2C(=O)CCCC2=O)c(Cl)c1COCC(F)(F)F,100.0,0.0
+Terbacil,Cc1[nH]c(=O)n(C(C)(C)C)c(=O)c1Cl,78.82,0.0
+Terbucarb,CNC(=O)Oc1c(C(C)(C)C)cc(C)cc1C(C)(C)C,100.0,0.0
+Terbumeton,CCNc1nc(NC(C)(C)C)nc(OC)n1,14.0,0.0
+Terbutryn,CCNc1nc(NC(C)(C)C)nc(SC)n1,2.3844444444444446,1.0
+Tetrachlorvinphos,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,0.62475,1.0
+Tetraconazole,FC(F)C(F)(F)OCC(Cn1cncn1)c1ccc(Cl)cc1Cl,3.9899999999999998,1.0
+Tetradifon,O=S(=O)(c1ccc(Cl)cc1)c1cc(Cl)c(Cl)cc1Cl,1.3933333333333333,1.0
+Tetraethyl pyrophosphate,CCOP(=O)(OCC)OP(=O)(OCC)OCC,1.0666666666666667,1.0
+Tetramethrin,CC(C)=CC1C(C(=O)OCN2C(=O)C3=C(CCCC3)C2=O)C1(C)C,0.035919999999999994,1.0
+Tetrasul,Clc1ccc(Sc2cc(Cl)c(Cl)cc2Cl)cc1,11.0,0.0
+Thiacloprid,N#CN=C1SCCN1Cc1ccc(Cl)nc1,60.02499999999999,0.0
+Thiamethoxam,CN1COCN(Cc2cnc(Cl)s2)C1=N[N+](=O)[O-],107.0,0.0
+Thiazopyr,COC(=O)c1c(C(F)F)nc(C(F)(F)F)c(C2=NCCS2)c1CC(C)C,3.45,1.0
+Thidiazuron,O=C(Nc1ccccc1)Nc1cnns1,25.5,0.0
+Thiencarbazone-methyl,COC(=O)c1csc(C)c1S(=O)(=O)NC(=O)n1nc(OC)n(C)c1=O,105.5,0.0
+Thifensulfuron-methyl,COC(=O)c1sccc1S(=O)(=O)NC(=O)Nc1nc(C)nc(OC)n1,100.0,0.0
+Thiobencarb,CCN(CC)C(=O)SCc1ccc(Cl)cc1,1.2615555555555558,1.0
+Thiodicarb,CSC(C)=NOC(=O)N(C)SN(C)C(=O)ON=C(C)SC,2.355,1.0
+Thiourea,NC(N)=S,100.0,0.0
+Thiram,CN(C)C(=S)SSC(=S)N(C)C,0.1746199934,1.0
+Tolfenpyrad,CCc1nn(C)c(C(=O)NCc2ccc(Oc3ccc(C)cc3)cc2)c1Cl,0.0037136666666666668,1.0
+Tolylfluanid,Cc1ccc(N(SC(F)(Cl)Cl)S(=O)(=O)N(C)C)cc1,0.03,1.0
+Topramezone,Cc1c(C(=O)c2c[nH]n(C)c2=O)ccc(S(C)(=O)=O)c1C1=NOCC1,143.79999999999998,0.0
+Tralkoxydim,CCONC(CC)=C1C(=O)CC(c2c(C)cc(C)cc2C)CC1=O,44.0,0.0
+Tralomethrin,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1C(Br)C(Br)(Br)Br,0.030815384615384613,1.0
+Tralopyril,N#Cc1c(-c2ccc(Cl)cc2)[nH]c(C(F)(F)F)c1Br,0.0022500000000000003,1.0
+Tri-allate,CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,1.35,1.0
+Triadimenol,CC(C)(C)C(O)C(Oc1ccc(Cl)cc1)n1cncn1,25.625,0.0
+Triasulfuron,COc1nc(C)nc(NC(=O)NS(=O)(=O)c2ccccc2OCCCl)n1,100.0,0.0
+Tribenuron-methyl,COC(=O)c1ccccc1S(=O)(=O)NC(=O)N(C)c1nc(C)nc(OC)n1,480.6066666666666,0.0
+Trichloronate,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,0.20625,1.0
+Triclopyr-butotyl,CCCCOCCOC(=O)COc1nc(Cl)c(Cl)cc1Cl,1.0693333333333332,1.0
+Triclopyr-triethylammonium,CCN(CC)CC.O=C(O)COc1nc(Cl)c(Cl)cc1Cl,394.78125,0.0
+Tridiphane,Clc1cc(Cl)cc(C2(CC(Cl)(Cl)Cl)CO2)c1,0.7400000000000001,1.0
+Trifenmorph,c1ccc(C(c2ccccc2)(c2ccccc2)N2CCOCC2)cc1,1.01,1.0
+Trifloxystrobin,CON=C(C(=O)OC)c1ccccc1CON=C(C)c1cccc(C(F)(F)F)c1,0.05266666666666667,1.0
+Triflumizole,CCCOCC(=Nc1ccc(Cl)cc1C(F)(F)F)n1ccnc1,0.7875,1.0
+Triforine,O=CNC(N1CCN(C(NC=O)C(Cl)(Cl)Cl)CC1)C(Cl)(Cl)Cl,264.175,0.0
+Trinexapac-ethyl,CCOC(=O)C1CC(=O)C(=C(O)C2CC2)C(=O)C1,71.925,0.0
+Trioxymethylene,C1OCOCO1,5950.0,0.0
+Triprene,CCSC(=O)C=C(C)C=CCC(C)CCCC(C)(C)OC,87.0,0.0
+Triticonazole,CC1(C)CCC(=Cc2ccc(Cl)cc2)C1(O)Cn1cncn1,3.9499999999999997,1.0
+Urea sulfate,NC(N)=O.O=S(=O)(O)O,80.0,0.0
+Zineb,S=C([S-])NCCNC(=S)[S-].[Zn+2],100.4,0.0
+Ziram,CN(C)C(=S)[S-].CN(C)C(=S)[S-].[Zn+2],0.6988222222222221,1.0
+Zoxamide,CCC(C)(NC(=O)c1cc(Cl)c(C)c(Cl)c1)C(=O)CCl,0.47300000000000003,1.0
+acenaphthene,C1CC2=CC=CC3=C2C1=CC=C3,1.6908,1.0
+alcohol,CCO,7062.5,0.0
+alpha-cypermethrin,CC1(C(C1C(=O)OC(C#N)C2=CC(=CC=C2)OC3=CC=CC=C3)C=C(Cl)Cl)C,0.03770385714285714,1.0
+ammonium carbamate,C(=O)(N)[O-].[NH4+],40.6,0.0
+ammonium fluosilicate;ammonium fluorosilicate,[NH4+].F[Si-2](F)(F)(F)(F)F,28.7,0.0
+ammonium thiocyanate,C(#N)[S-].[NH4+],107.0,0.0
+ampicillin,CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=CC=C3)N)C(=O)O)C,1000.0,0.0
+amyl phenol,CCC(C)(C)C1=CC=C(C=C1)O,2.23,1.0
+arsanilic acid,C1=CC(=CC=C1N)[As](=O)(O)O,101.0,0.0
+arsenic trisulfide,S1[As]2S[As]1S2,135.1,0.0
+azadirachtin,CC=C(C)C(=O)OC1CC(C2(COC3C2C14COC(C4C(C3O)(C)C56C7CC(C5(O6)C)C8(C=COC8O7)O)(C(=O)OC)O)C(=O)OC)OC(=O)C,72.0,0.0
+bay-37342,CC1=CC(=CC(=C1SC)C)OP(=S)(OC)OC,0.32,1.0
+benzalkonium bromide,CCCCCCCCCCCC[N+](C)(C)CC1=CC=CC=C1.[Br-],6.55,1.0
+benzyladenine,C1=CC=C(C=C1)CNC2=NC=NC3=C2NC=N3,21.4,0.0
+bis(p-chlorophenoxy)methane,C1=CC(=CC=C1OCOC2=CC=C(C=C2)Cl)Cl,21.8,0.0
+bisphenol A,CC(C)(C1=CC=C(C=C1)O)C2=CC=C(C=C2)O,5.1433333333333335,1.0
+bisultap,[O-]S(=O)(=S)[O-].[Na+].[Na+],24000.0,0.0
+bleaching powder,[O-]Cl.[O-]Cl.[Ca+2],0.31786363636363635,1.0
+bromine,BrBr,0.54,1.0
+busan 90,C1=CC(=CC=C1C(=O)CBr)O,2.4166666666666665,1.0
+butoxy polypropylene glycol,CCCCOCC(C)OCC(C)O,50.0,0.0
+butynediol,C(C#CCO)O,53.6,0.0
+cadmium carbonate,C(=O)([O-])[O-].[Cd+2],2658.0,0.0
+caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,151.0,0.0
+calcium propionate,CCC(=O)[O-].CCC(=O)[O-].[Ca+2],180.0,0.0
+catechol,C1=CC=C(C(=C1)O)O,6.804,1.0
+ceepryn chloride,CCCCCCCCCCCCCCCC[N+]1=CC=CC=C1.[Cl-],0.15,1.0
+chlorhexidine acetate,CC(=O)O.CC(=O)O.C1=CC(=CC=C1NC(=NC(=NCCCCCCN=C(N)N=C(N)NC2=CC=C(C=C2)Cl)N)N)Cl,1.2355,1.0
+chlorobutanol,CC(C)(C(Cl)(Cl)Cl)O,135.0,0.0
+chloronitropropane,CC(CCl)[N+](=O)[O-],0.131,1.0
+chloropropanol,CC(CCl)O,245.0,0.0
+chlortetracycline,CC1(C2CC3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C(C=CC(=C41)Cl)O)O)O)O)C(=O)N)N(C)C)O,78.9,0.0
+cis-chlordane,C1C2C(C(C1Cl)Cl)C3(C(=C(C2(C3(Cl)Cl)Cl)Cl)Cl)Cl,0.05475000000000001,1.0
+citronellal oil,,17.3,0.0
+creosote,,0.9233333333333333,1.0
+cryolite,F[Al-3](F)(F)(F)(F)F.[Na+].[Na+].[Na+],147.375,0.0
+cuprous thiocyanate,C(#N)[S-].[Cu+],0.0605,1.0
+de-pcb 153,C1=C(C(=CC(=C1Cl)Cl)Cl)C2=CC(=C(C=C2Cl)Cl)Cl,0.0013,1.0
+de-pcb 28,C1=CC(=CC=C1C2=C(C=C(C=C2)Cl)Cl)Cl,0.16,1.0
+de-pcb 52,C1=CC(=C(C=C1Cl)C2=C(C=CC(=C2)Cl)Cl)Cl,0.03,1.0
+diazepam,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,12.7,0.0
+dibromosalicylaldehyde,C1=C(C=C(C(=C1C=O)O)Br)Br,0.85,1.0
+dibutyl adipate;butyl adipate,CCCCOC(=O)CCCCC(=O)OCCCC,3.64,1.0
+diclofenac,C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl,40.54,0.0
+dimanin c,C1(=NC(=O)N(C(=O)N1Cl)Cl)[O-].[Na+],1.792,1.0
+dimethyl sulfoxide,CS(=O)C,17017.5,0.0
+dymex,CC(=O)C1=CC=CC=C1,184.33333333333334,0.0
+ed-cu-15;copper chelate,C(CN(CC(=O)[O-])CC(=O)[O-])N(CC(=O)[O-])CC(=O)[O-].[Na+].[Na+].[Cu+2],838.0,0.0
+emamectin benzoate,CCC(C)C1C(C=CC2(O1)CC3CC(O2)CC=C(C(C(C=CC=C4COC5C4(C(C=C(C5O)C)C(=O)O3)O)C)OC6CC(C(C(O6)C)OC7CC(C(C(O7)C)NC)OC)OC)C)C.C1=CC=C(C=C1)C(=O)O,0.18266666666666667,1.0
+endosulfan sulfate,C1C2C(COS(=O)(=O)O1)C3(C(=C(C2(C3(Cl)Cl)Cl)Cl)Cl)Cl,0.0014,1.0
+enrofloxacin,CCN1CCN(CC1)C2=C(C=C3C(=C2)N(C=C(C3=O)C(=O)O)C4CC4)F,100.0,0.0
+epichlorhydrin,C1C(O1)CCl,14.962499999999999,0.0
+erythromycin,CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)O)(C)O,224.5,0.0
+estradiol,CC12CCC3C(C1CCC2O)CCC4=C3C=CC(=C4)O,2e-06,1.0
+ethyl acetate,CCOC(=O)C,379.76666666666665,0.0
+ethylenediamine,C(CN)N,336.8,0.0
+ethylenethiourea,C1CNC(=S)N1,502.0,0.0
+ethylmercuric chloride,CC[Hg]Cl,0.8220000000000001,1.0
+eugenol,COC1=C(C=CC(=C1)CC=C)O,50.29999999999999,0.0
+ferrous sulfate heptahydrate,O.O.O.O.O.O.O.[O-]S(=O)(=O)[O-].[Fe+2],36.0,0.0
+furacillin,C1=C(OC(=C1)[N+](=O)[O-])C=NNC(=O)N,47.0,0.0
+gentamicin sulfate,CC(C1CCC(C(O1)OC2C(CC(C(C2O)OC3C(C(C(CO3)(C)O)NC)O)N)N)N)N.CC(C1CCC(C(O1)OC2C(CC(C(C2O)OC3C(C(C(CO3)(C)O)NC)O)N)N)N)NC.CC1(COC(C(C1NC)O)OC2C(CC(C(C2O)OC3C(CCC(O3)CN)N)N)N)O.OS(=O)(=O)O,955.0,0.0
+glycerol,C(C(CO)O)O,54.0,0.0
+heptachlor epoxide,C12C(C(C3C1O3)Cl)C4(C(=C(C2(C4(Cl)Cl)Cl)Cl)Cl)Cl,0.01265,1.0
+hexachloroethane,C(C(Cl)(Cl)Cl)(Cl)(Cl)Cl,1.3524956166666666,1.0
+hpmts,CC(CSS(=O)(=O)C)O,48.06666666666666,0.0
+indometacin,CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O,81.92,0.0
+iodoform,C(I)(I)I,2.92,1.0
+isopropyl alcohol,CC(C)O,6997.5,0.0
+isoxadifen-ethyl,CCOC(=O)C1=NOC(C1)(C2=CC=CC=C2)C3=CC=CC=C3,0.28,1.0
+ivermectin,CCC(C)[C@H]1O[C@]2(CC[C@@H]1C)C[C@@H]3C[C@@H](C/C=C(C)/[C@@H](O[C@H]4C[C@H](OC)[C@@H](O[C@H]5C[C@H](OC)[C@@H](O)[C@H](C)O5)[C@H](C)O4)[C@@H](C)/C=C/C=C/6CO[C@@H]7[C@H](O)C(=C[C@@H](C(=O)O3)[C@]67O)C)O2.CO[C@H]8C[C@@H](O[C@@H](C)[C@@H]8O)O[C@H]9[C@H](C)O[C@H](C[C@@H]9OC)O[C@H]\%10[C@@H](C)/C=C/C=C/%11CO[C@@H]%12[C@H](O)C(=C[C@@H](C(=O)O[C@H]%13C[C@@H](C/C=C%10C)O[C@@]%14(CC[C@H](C)[C@H](O%14)C(C)C)C%13)[C@]%11%12O)C,0.0039,1.0
+lethane 384,CCCCOCCOCCSC#N,4.85,1.0
+m-xylenol,CC1=CC(=CC(=C1)O)C,22.0,0.0
+malaoxon,CCOC(=O)CC(C(=O)OCC)SP(=O)(OC)OC,3.1,1.0
+mebendazole,COC(=O)NC1=NC2=C(N1)C=C(C=C2)C(=O)C3=CC=CC=C3,0.29,1.0
+mefenpyr-diethyl,CCOC(=O)C1=NN(C(C1)(C)C(=O)OCC)C2=C(C=C(C=C2)Cl)Cl,4.2,1.0
+menadione,CC1=CC(=O)C2=CC=CC=C2C1=O,0.415,1.0
+mercury compounds,[Hg],0.4891052631578947,1.0
+metronidazole,CC1=NC=C(N1CCO)[N+](=O)[O-],550.0,0.0
+n-octyl bicycloheptene dicarboximide,CCCCC(CC)CN1C(=O)C2C3CC(C2C1=O)C=C3,1.3229,1.0
+neomycin,C1C(C(C(C(C1N)OC2C(C(C(C(O2)CN)O)O)N)OC3C(C(C(O3)CO)OC4C(C(C(C(O4)CN)O)O)N)O)O)N,80.8,0.0
+oxytetracycline hydrochloride,CC1(C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O)O.Cl,97.0,0.0
+paracetamol,CC(=O)NC1=CC=C(C=C1)O,814.0,0.0
+paraoxon-ethyl,CCOP(=O)(OCC)OC1=CC=C(C=C1)[N+](=O)[O-],0.29000000000000004,1.0
+pentachloroanisole,COC1=C(C(=C(C(=C1Cl)Cl)Cl)Cl)Cl,0.9199999999999999,1.0
+pentachlorobenzene,C1=C(C(=C(C(=C1Cl)Cl)Cl)Cl)Cl,0.26881778,1.0
+phenanthrene,C1=CC=C2C(=C1)C=CC3=CC=CC=C32,1.2696666666666667,1.0
+phenobarbital,CCC1(C(=O)NC(=O)NC1=O)C2=CC=CC=C2,484.0,0.0
+phthalimide,C1=CC=C2C(=C1)C(=O)NC2=O,52.0,0.0
+polyethylene glycol,OCCO,20000.0,0.0
+potassium bromide,[K+].[Br-],100.0,0.0
+potassium chloride,[Cl-].[K+],1126.0,0.0
+praziquantel,C1CCC(CC1)C(=O)N2CC3C4=CC=CC=C4CCN3C(=O)C2,29.22,0.0
+sodium arsenate,[O-][As](=O)([O-])[O-].[Na+].[Na+].[Na+],153.66666666666666,0.0
+sodium benzoate,C1=CC=C(C=C1)C(=O)[O-].[Na+],292.0,0.0
+sodium bisulfite,OS(=O)[O-].[Na+],280.22,0.0
+sodium bromide,[Na+].[Br-],10619.75,0.0
+sodium cacodylate,C[As](=O)(C)[O-].[Na+],17.0,0.0
+sodium carboxymethylcellulose,CC(=O)O.C(C(C(C(C(C=O)O)O)O)O)O.[Na],20000.0,0.0
+sodium ethyl xanthate,CCOC(=S)[S-].[Na+],33.0,0.0
+sodium hydroxide,[OH-].[Na+],125.0,0.0
+sodium nitrate,[N+](=O)([O-])[O-].[Na+],4230.854166666667,0.0
+sodium propionate,CCC(=O)[O-].[Na+],2460.0,0.0
+sodium sulfate,[O-]S(=O)(=O)[O-].[Na+].[Na+],10071.833333333334,0.0
+"sodium tetraborate,anhydrous",B1(OB2OB(OB(O1)O2)[O-])[O-].[Na+].[Na+],2750.0,0.0
+sodium thioarsenate,C(#N)[S-].[Na+],166.5,0.0
+sodium xanthogenate,ClCl,0.32549999999999996,1.0
+sulfachlorpyridazine,C1=CC(=CC=C1N)S(=O)(=O)NC2=NN=C(C=C2)Cl,535.7,0.0
+sulfadimethoxine,COC1=NC(=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N)OC,500.0,0.0
+sulfadimidine,CC1=CC(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C,100.0,0.0
+sulfamerazine,CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N,100.0,0.0
+sulfamethoxazole,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N,562.5,0.0
+tannic acid,C1=C(C=C(C(=C1O)O)O)C(=O)OC2=CC(=CC(=C2O)O)C(=O)OCC3C(C(C(C(O3)OC(=O)C4=CC(=C(C(=C4)OC(=O)C5=CC(=C(C(=C5)O)O)O)O)O)OC(=O)C6=CC(=C(C(=C6)OC(=O)C7=CC(=C(C(=C7)O)O)O)O)O)OC(=O)C8=CC(=C(C(=C8)OC(=O)C9=CC(=C(C(=C9)O)O)O)O)O)OC(=O)C1=CC(=C(C(=C1)OC(=O)C1=CC(=C(C(=C1)O)O)O)O)O,37.0,0.0
+tetrachlorophenol,C1=C(C(=C(C(=C1Cl)Cl)Cl)Cl)O,0.35200000000000004,1.0
+thallium acetate,CC(=O)[O-].[Tl+],151.0,0.0
+thiopental sodium,CCCC(C)C1(C(=O)NC(=NC1=O)[S-])CC.[Na+],26.2,0.0
+trichloroethylene,C(=C(Cl)Cl)Cl,47.875,0.0
+trichloroisocyanuric acid,C1(=O)N(C(=O)N(C(=O)N1Cl)Cl)Cl,0.32,1.0
+trichloromelamine,C1(=NC(=NC(=N1)NCl)NCl)NCl,3.925,1.0
+triethanolamine,C(CO)N(CCO)CCO,11800.0,0.0
+trimethoprim,COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N,100.0,0.0
+vancide th,CCN1CN(CN(C1)CC)CC,29.7,0.0

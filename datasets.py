@@ -22,8 +22,8 @@ def load_dataset_random(path, dataset, seed):
     random.shuffle(indices)
 
     # split train:val:test
-    train_size = int(0.8 * len(pyg_dataset))
-    val_size = int(0.1 * len(pyg_dataset))
+    train_size = int(0.9 * len(pyg_dataset))
+    val_size = int(0.05 * len(pyg_dataset))
     test_size = len(pyg_dataset) - train_size - val_size
 
     trn_id, val_id, test_id = indices[:train_size], \
@@ -35,7 +35,8 @@ def load_dataset_random(path, dataset, seed):
     test = pyg_dataset[torch.LongTensor(test_id)]
 
     weights = []
-    y = pyg_dataset.data.y[:]
+    # y = pyg_dataset.data.y[:]
+    y = trn.y[:]
     valid_mask = (y == 0) | (y == 1)
     valid_y = y[valid_mask]
     pos_len = valid_y.sum().item()

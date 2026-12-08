@@ -239,6 +239,7 @@ class MolDataset(InMemoryDataset):
         )
         return data
 
+
 def generate_scaffold(mol, include_chirality=False):
 
     mol = Chem.MolFromSmiles(mol) if type(mol) == str else mol
@@ -323,3 +324,82 @@ def scaffold_split(pyg_dataset, sizes=(0.8, 0.1, 0.1), balanced=True, seed=1):
 
     return train_ids, val_ids, test_ids, weights
 
+def scaffold_kfold_split(pyg_dataset, num_folds=10, balanced=True, seed=1):
+    """
+    基于 Murcko Scaffold 进行 10-Fold 骨架切分
+    :param pyg_dataset: PyG 数据集对象
+    :param num_folds: 折数，默认 10
+    :param balanced: 是否开启大小骨架打乱平衡策略
+    :param seed: 随机种子
+    :return: folds (List[List[int]]), weights (List[float])
+    """
+    print('generating scaffold for 10-fold cross validation......')
+    num = len(pyg_dataset)
+    
+    # 兼容 PyG 访问方式，获取 SMILES
+    if hasattr(pyg_dataset, 'smiles'):
+        smiles_list = pyg_dataset.smiles
+    elif hasattr(pyg_dataset, 'data') and hasattr(pyg_dataset.data, 'smiles'):
+        smiles_list = pyg_dataset.data.smiles
+    else:
+        smiles_list = [d.smiles for d in pyg_dataset]
+
+    # 获取骨架到样本索引的映射
+    scaffold_to_indices = scaffold_to_smiles(smiles_list, use_indices=True)
+
+    random.seed(seed)
+    target_fold_size = num / num_folds  # 每个 Fold 期望的分子数量
+
+    if balanced:
+        index_sets = list(scaffold_to_indices.values())
+        big_index_sets = []
+        small_index_sets = []
+
+        # 将包含分子数较多的骨架与小骨架分离
+        for index_set in index_sets:
+            if len(index_set) > target_fold_size / 2:
+                big_index_sets.append(index_set)
+            else:
+                small_index_sets.append(index_set)
+
+        random.shuffle(big_index_sets)
+        random.shuffle(small_index_sets)
+        index_sets = big_index_sets + small_index_sets
+    else:
+        index_sets = sorted(list(scaffold_to_indices.values()),
+                            key=lambda index_set: len(index_set),
+                            reverse=True)
+
+    # 创建 10 个桶用于存放 10 折的索引
+    folds = [[] for _ in range(num_folds)]
+    fold_sizes = [0] * num_folds
+
+    # 贪心/轮询算法：每次将新的骨架集合放入当前总样本数最少的 Fold 桶中
+    for index_set in index_sets:
+        min_fold_idx = fold_sizes.index(min(fold_sizes))
+        folds[min_fold_idx].extend(index_set)
+        fold_sizes[min_fold_idx] += len(index_set)
+
+    # 验证索引总数
+    total_split_smiles = sum(len(f) for f in folds)
+    assert total_split_smiles == num, f"Split error: {total_split_smiles} != {num}"
+
+    print(f'Total scaffolds = {len(scaffold_to_indices):,} | Total smiles = {num:,}')
+    for i, f in enumerate(folds):
+        print(f'  - Fold {i+1}: {len(f):,} smiles')
+
+    # 计算全数据集的 Class Weights
+    # 兼容获取 labels 方式
+    if hasattr(pyg_dataset, 'data') and hasattr(pyg_dataset.data, 'y'):
+        y_all = pyg_dataset.data.y
+    else:
+        y_all = torch.tensor([d.y.item() for d in pyg_dataset])
+        
+    pos_len = (y_all > 0).sum().item()
+    neg_len = num - pos_len
+    weights = [
+        (neg_len + pos_len) / neg_len,
+        (neg_len + pos_len) / pos_len
+    ]
+
+    return folds
