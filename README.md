@@ -1,8 +1,8 @@
 # HTMANet: Interpretable Multi-Species Ecotoxicity Prediction via Hierarchical Attention Networks
 
 <p align="center">
-  <a href="img/overview.png">
-    <img src="img/overview.png" alt="HTMANet Architecture" width="90%">
+  <a href="img/abstract.png">
+    <img src="img/abstract.png" alt="HTMANet Architecture" width="90%">
   </a>
 </p>
 
